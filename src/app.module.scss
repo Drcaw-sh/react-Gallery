@@ -4,6 +4,9 @@
   justify-items: center;
   width: 80%;
   margin: 0 auto;
+  box-sizing: border-box;
+  padding-left: 5%;
+  padding-right: 5%;
 }
 
 .hcontainer {
@@ -20,7 +23,23 @@
 
 .header {
   color: rgba(0,0,0,0.4);
-  margin-bottom: 100px;
-  margin-top: 50px;
-  margin-left: 120px; 
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  margin-left: 50px;
+  margin-bottom: 80px;
 }
+
+.loadBtn {
+  margin: 20px 50px;
+  border-radius: 1rem;
+  padding: 4px 10px;
+  border: none;
+  background-color: rgb(209, 200, 186);
+  color: rgba(0,0,0,0.8);
+
+  &:hover {
+    cursor: pointer;
+    background-color: blanchedalmond;
+  }
+}
+
